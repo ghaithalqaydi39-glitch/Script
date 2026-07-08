@@ -1,3 +1,4 @@
-loadstring(game:HttpGet("https://githubusercontent.com", true))()
+loadstring(game:HttpGet("https://githubusercontent.com"))()
+
 
 
